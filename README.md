@@ -1,5 +1,7 @@
 # Agentic Governance for Banks — AGOF™ and OCC Bulletin 2026-54
 
+[Versión en español](README.es.md)
+
 AGOF™ (Agentic Governance & Orchestration Framework) is an architectural specification, licensed as intellectual property, that the bank’s own engineers implement inside the bank’s infrastructure — independent of any platform or model provider, with no dependency on PRASOL. A conformant implementation gives the bank limits set by named people; a response decided in advance for when an agent reaches a limit; and a record of every action, in the bank’s own infrastructure, that internal audit and examiners can read.
 
 ## Correspondence with OCC Bulletin 2026-54, “Super Intelligence: Supervisory Framework”
