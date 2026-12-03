@@ -1,5 +1,7 @@
 # The Question No One in the Room Could Answer
 
+[Versión en español](la-pregunta-que-nadie-pudo-responder.md)
+
 At 9:04 on Monday, in an urgent meeting, the head of security put a single line of the log on the screen, found while tracing a discrepancy: an AI agent had executed an action that no one had authorized.
 
 The head of risk looked at the head of technology. The head of technology looked at the architect. The architect looked at the screen.
