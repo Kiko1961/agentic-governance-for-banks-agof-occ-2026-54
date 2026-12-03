@@ -1,5 +1,7 @@
 # La pregunta que nadie en la sala pudo responder
 
+[English version](the-question-no-one-could-answer.md)
+
 A las 9:04 del lunes, en una reunión urgente, el director de seguridad puso en pantalla una sola línea del registro, hallada al rastrear una discrepancia: un agente de IA había ejecutado una acción que nadie había autorizado.
 
 El director de riesgos miró al de tecnología. El de tecnología miró al arquitecto. El arquitecto miró la pantalla.
