@@ -1,6 +1,6 @@
 # Gobernanza agéntica para bancos — AGOF™ y el Boletín 2026-54 de la OCC
 
-[Artículo: «La pregunta que nadie en la sala pudo responder»](la-pregunta-que-nadie-pudo-responder.md)
+[English version](README.md)
 
 AGOF™ (Agentic Governance & Orchestration Framework) es una especificación arquitectónica, licenciada como propiedad intelectual, que los propios ingenieros del banco implementan dentro de su infraestructura —independiente de cualquier plataforma o proveedor de modelos, sin dependencia de PRASOL—. Una implementación conforme da al banco límites fijados por personas identificadas por su nombre; una respuesta decidida de antemano para cuando un agente alcance un límite; y un registro de cada acción, en la propia infraestructura del banco, que la auditoría interna y los examinadores pueden leer.
 
